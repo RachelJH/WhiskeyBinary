@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611829756188",
+    "project_id": "whiskeybinary-e1a65",
+    "storage_bucket": "whiskeybinary-e1a65.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611829756188:android:87108204d640c87368cad9",
+        "android_client_info": {
+          "package_name": "com.example.whiskeybinary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYdJBSi9Xw0z0K_dXfX26JRNeY_SkKjJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

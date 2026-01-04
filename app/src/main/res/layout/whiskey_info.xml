@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#432818">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/imageWhiskey_info"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_margin="20sp" />
+
+        <TextView
+            android:id="@+id/textWhiskeyName_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text=""
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#BB9457"
+            android:layout_margin="4sp" />
+
+        <Button
+            android:id="@+id/btnAddToMyCollection"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_edittext"
+            android:text="마이 컬렉션에 추가"
+            android:layout_marginLeft="10sp"
+            android:layout_marginBottom="-25sp"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textWhiskeyRating_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:text=""
+            android:textSize="20sp"
+            android:layout_margin="5sp"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="5sp"
+            android:layout_centerInParent="true"
+            android:background="#BB9457" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_gravity="start"
+            android:layout_rowWeight="0"
+            android:text="Description"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#BB9457"
+            android:layout_margin="8sp" />
+
+        <TextView
+            android:id="@+id/whiskeyInfoText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text=""
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#BB9457"
+            android:layout_margin="8sp" />
+    </LinearLayout>
+</ScrollView>
